@@ -2,12 +2,13 @@ import ClassComponent from './components/ClassComponent.tsx';
 import ArrowFunctionComponentWithProps from './components/ArrowFunctionComponentWithProps.tsx';
 import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalComponentWithPropsType.tsx';
 import Card from './components/Card.tsx';
-import Layout from '@/components/Layout.tsx';
+import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
+// import Layout from '@/components/Layout.tsx';
 
 function App() {
   return (
     <>
-      <Layout>
+      <LayoutWithTitle pageTitle="Home Page">
         <ArrowFunctionComponentWithProps title="I am an Arrow functional component with Props" />
 
         <ArrowFunctionalComponentWithPropsType
@@ -22,7 +23,7 @@ function App() {
           <p>This is a Component compositions</p>
           <ClassComponent />
         </Card>
-      </Layout>
+      </LayoutWithTitle>
     </>
   );
 }
