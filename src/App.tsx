@@ -6,6 +6,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 import UserList from '@/components/UserList.tsx';
 
 import Counter from '@/components/Counter.tsx';
+import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
 
 function App() {
   return (
@@ -28,6 +29,7 @@ function App() {
         <UserList />
 
         <Counter />
+        <CounterWithMoreStates />
       </LayoutWithTitle>
     </>
   );
