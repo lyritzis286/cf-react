@@ -7,6 +7,7 @@ import UserList from '@/components/UserList.tsx';
 import CounterWithoutState from '@/components/CounterWithoutState.tsx';
 import FunctionalComponentWithState from '@/components/FunctionalComponentWithState.tsx';
 // import Layout from '@/components/Layout.tsx';
+import ClassComponentWithState from '@/components/ClassComponentWithState.tsx';
 
 function App() {
   return (
@@ -29,6 +30,7 @@ function App() {
         <UserList />
         <CounterWithoutState />
         <FunctionalComponentWithState />
+        <ClassComponentWithState />
       </LayoutWithTitle>
     </>
   );
