@@ -8,6 +8,7 @@ import UserList from '@/components/UserList.tsx';
 import Counter from '@/components/Counter.tsx';
 import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
 import NameChanger from '@/components/NameChanger.tsx';
+import StateWithArray from '@/components/StateWithArray.tsx';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <Card title="">
           {/*<CounterWithMoreStates />*/}
           <NameChanger />
+          <StateWithArray />
           {/*<p>This is a Component compositions</p>*/}
           {/*<ClassComponent />*/}
         </Card>
