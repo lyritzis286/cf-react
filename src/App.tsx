@@ -7,6 +7,7 @@ import UserList from '@/components/UserList.tsx';
 
 import Counter from '@/components/Counter.tsx';
 import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
+import NameChanger from '@/components/NameChanger.tsx';
 
 function App() {
   return (
@@ -19,17 +20,15 @@ function App() {
           description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum cumque deserunt inventore minus quaerat sit. A ab accusantium excepturi facere itaque nam neque nesciunt provident repellendus sit totam, veritatis vero.
 "
         />
-        <Card
-          title="I am an Arrow functional component with Props"
-          description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Adipisci alias aperiam atque blanditiis consectetur consequatur debitis dolores error excepturi facilis fugit harum hic id in ipsa iusto, magnam minima molestias nemo nesciunt numquam odio odit officia placeat possimus quae qui quibusdam quis sed sint sunt voluptate voluptatem voluptatibus! Dolorum, iste."
-        >
-          <p>This is a Component compositions</p>
-          <ClassComponent />
+        <Card title="">
+          {/*<CounterWithMoreStates />*/}
+          <NameChanger />
+          {/*<p>This is a Component compositions</p>*/}
+          {/*<ClassComponent />*/}
         </Card>
-        <UserList />
+        {/*<UserList />*/}
 
-        <Counter />
-        <CounterWithMoreStates />
+        {/*<Counter />*/}
       </LayoutWithTitle>
     </>
   );
