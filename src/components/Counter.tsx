@@ -1,5 +1,5 @@
 import { useState } from 'react';
-
+import CounterButton from '@/components/CounterButton.tsx';
 const Counter = () => {
   const [count, setCount] = useState(0);
   const increaseCount = () => {
@@ -19,25 +19,20 @@ const Counter = () => {
   return (
     <>
       <h1 className="text-center text-2xl">Count: {count}</h1>
-      <div className="text-center space-x-4 pt-8">
-        <button
-          className="bg-black text-white py-2 px-4"
-          onClick={increaseCount}
-        >
-          Increase
-        </button>
-        <button
-          className="bg-black text-white py-2 px-4"
+      <div className={'text-center space-x-4 pt-8'}>
+        <CounterButton label={'Increase'} onClick={increaseCount} />
+        <CounterButton
+          label={'Decrease'}
           onClick={decreaseCount}
-        >
-          Decrease
-        </button>
-        <button
-          className="bg-cf-dark-red text-white py-2 px-4"
+          disabled={count === 0}
+        />
+
+        <CounterButton
+          label={'Reset'}
           onClick={resetCount}
-        >
-          Reset
-        </button>
+          disabled={count === 0}
+          addClass="bg-cf-dark-red"
+        />
       </div>
     </>
   );

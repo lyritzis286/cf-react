@@ -4,10 +4,7 @@ import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalC
 import Card from './components/Card.tsx';
 import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 import UserList from '@/components/UserList.tsx';
-import CounterWithoutState from '@/components/CounterWithoutState.tsx';
-import FunctionalComponentWithState from '@/components/FunctionalComponentWithState.tsx';
-// import Layout from '@/components/Layout.tsx';
-import ClassComponentWithState from '@/components/ClassComponentWithState.tsx';
+
 import Counter from '@/components/Counter.tsx';
 
 function App() {
@@ -29,9 +26,7 @@ function App() {
           <ClassComponent />
         </Card>
         <UserList />
-        <CounterWithoutState />
-        <FunctionalComponentWithState />
-        <ClassComponentWithState />
+
         <Counter />
       </LayoutWithTitle>
     </>
