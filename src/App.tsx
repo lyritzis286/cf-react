@@ -7,9 +7,10 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 //
 // import Counter from '@/components/Counter.tsx';
 // import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
-import NameChanger from '@/components/NameChanger.tsx';
-import StateWithArray from '@/components/StateWithArray.tsx';
-import CounterAdvancedWithCustomHook from '@/components/CounterAdvancedWithCustomHook.tsx';
+// import NameChanger from '@/components/NameChanger.tsx';
+// import StateWithArray from '@/components/StateWithArray.tsx';
+// import CounterAdvancedWithCustomHook from '@/components/CounterAdvancedWithCustomHook.tsx';
+import NameChangerWithEffect from '@/components/NameChangerWithEffect.tsx';
 
 function App() {
   return (
@@ -30,7 +31,8 @@ function App() {
           {/*<ClassComponent />*/}
           {/*<UserList />*/}
           {/*<Counter />*/}
-          <CounterAdvancedWithCustomHook />
+          {/*<CounterAdvancedWithCustomHook />*/}
+          <NameChangerWithEffect />
         </Card>
       </LayoutWithTitle>
     </>
