@@ -9,6 +9,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
 import NameChanger from '@/components/NameChanger.tsx';
 import StateWithArray from '@/components/StateWithArray.tsx';
+import CounterAdvancedWithCustomHook from '@/components/CounterAdvancedWithCustomHook.tsx';
 
 function App() {
   return (
@@ -23,14 +24,14 @@ function App() {
         {/*/>*/}
         <Card title="">
           {/*<CounterWithMoreStates />*/}
-          <NameChanger />
-          <StateWithArray />
+          {/*<NameChanger />*/}
+          {/*<StateWithArray />*/}
           {/*<p>This is a Component compositions</p>*/}
           {/*<ClassComponent />*/}
+          {/*<UserList />*/}
+          {/*<Counter />*/}
+          <CounterAdvancedWithCustomHook />
         </Card>
-        {/*<UserList />*/}
-
-        {/*<Counter />*/}
       </LayoutWithTitle>
     </>
   );
