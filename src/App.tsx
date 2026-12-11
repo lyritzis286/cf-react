@@ -3,6 +3,8 @@
 // import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalComponentWithPropsType.tsx';
 import Card from './components/Card.tsx';
 import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
+import Counter from '@/components/Counter.tsx';
+import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
 //
 // import Counter from '@/components/Counter.tsx';
@@ -10,8 +12,8 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import NameChanger from '@/components/NameChanger.tsx';
 // import StateWithArray from '@/components/StateWithArray.tsx';
 // import CounterAdvancedWithCustomHook from '@/components/CounterAdvancedWithCustomHook.tsx';
-import NameChangerWithEffect from '@/components/NameChangerWithEffect.tsx';
-import Timer from '@/components/Timer.tsx';
+// import NameChangerWithEffect from '@/components/NameChangerWithEffect.tsx';
+// import Timer from '@/components/Timer.tsx';
 
 function App() {
   return (
@@ -33,8 +35,9 @@ function App() {
           {/*<UserList />*/}
           {/*<Counter />*/}
           {/*<CounterAdvancedWithCustomHook />*/}
-          <NameChangerWithEffect />
-          <Timer />
+          {/*<NameChangerWithEffect />*/}
+          {/*<Timer />*/}
+          <CountDown />
         </Card>
       </LayoutWithTitle>
     </>
