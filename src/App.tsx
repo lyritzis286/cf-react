@@ -1,12 +1,12 @@
-import ClassComponent from './components/ClassComponent.tsx';
-import ArrowFunctionComponentWithProps from './components/ArrowFunctionComponentWithProps.tsx';
-import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalComponentWithPropsType.tsx';
+// import ClassComponent from './components/ClassComponent.tsx';
+// import ArrowFunctionComponentWithProps from './components/ArrowFunctionComponentWithProps.tsx';
+// import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalComponentWithPropsType.tsx';
 import Card from './components/Card.tsx';
 import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
-import UserList from '@/components/UserList.tsx';
-
-import Counter from '@/components/Counter.tsx';
-import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
+// import UserList from '@/components/UserList.tsx';
+//
+// import Counter from '@/components/Counter.tsx';
+// import CounterWithMoreStates from '@/components/CounterWithMoreStates.tsx';
 import NameChanger from '@/components/NameChanger.tsx';
 import StateWithArray from '@/components/StateWithArray.tsx';
 
@@ -14,13 +14,13 @@ function App() {
   return (
     <>
       <LayoutWithTitle pageTitle="Home Page">
-        <ArrowFunctionComponentWithProps title="I am an Arrow functional component with Props" />
+        {/*  <ArrowFunctionComponentWithProps title="I am an Arrow functional component with Props" />*/}
 
-        <ArrowFunctionalComponentWithPropsType
-          title="I am an Arrow functional component with Props"
-          description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum cumque deserunt inventore minus quaerat sit. A ab accusantium excepturi facere itaque nam neque nesciunt provident repellendus sit totam, veritatis vero.
-"
-        />
+        {/*  <ArrowFunctionalComponentWithPropsType*/}
+        {/*    title="I am an Arrow functional component with Props"*/}
+        {/*    description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum cumque deserunt inventore minus quaerat sit. A ab accusantium excepturi facere itaque nam neque nesciunt provident repellendus sit totam, veritatis vero.*/}
+
+        {/*/>*/}
         <Card title="">
           {/*<CounterWithMoreStates />*/}
           <NameChanger />
