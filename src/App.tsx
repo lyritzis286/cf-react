@@ -3,8 +3,9 @@
 // import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalComponentWithPropsType.tsx';
 import Card from './components/Card.tsx';
 import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
-import Counter from '@/components/Counter.tsx';
-import CountDown from '@/components/CountDown.tsx';
+import OnlineStatus from '@/components/OnlineStatus.tsx';
+// import Counter from '@/components/Counter.tsx';
+// import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
 //
 // import Counter from '@/components/Counter.tsx';
@@ -37,7 +38,8 @@ function App() {
           {/*<CounterAdvancedWithCustomHook />*/}
           {/*<NameChangerWithEffect />*/}
           {/*<Timer />*/}
-          <CountDown />
+          {/*<CountDown />*/}
+          <OnlineStatus />
         </Card>
       </LayoutWithTitle>
     </>
