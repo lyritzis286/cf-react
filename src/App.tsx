@@ -11,6 +11,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import StateWithArray from '@/components/StateWithArray.tsx';
 // import CounterAdvancedWithCustomHook from '@/components/CounterAdvancedWithCustomHook.tsx';
 import NameChangerWithEffect from '@/components/NameChangerWithEffect.tsx';
+import Timer from '@/components/Timer.tsx';
 
 function App() {
   return (
@@ -33,6 +34,7 @@ function App() {
           {/*<Counter />*/}
           {/*<CounterAdvancedWithCustomHook />*/}
           <NameChangerWithEffect />
+          <Timer />
         </Card>
       </LayoutWithTitle>
     </>
