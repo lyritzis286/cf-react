@@ -4,6 +4,7 @@
 import Card from './components/Card.tsx';
 import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 import OnlineStatus from '@/components/OnlineStatus.tsx';
+import AutoRedirect from '@/components/AutoRedirect.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -39,7 +40,8 @@ function App() {
           {/*<NameChangerWithEffect />*/}
           {/*<Timer />*/}
           {/*<CountDown />*/}
-          <OnlineStatus />
+          {/*<OnlineStatus />*/}
+          <AutoRedirect />
         </Card>
       </LayoutWithTitle>
     </>
