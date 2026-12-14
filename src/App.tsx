@@ -10,6 +10,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import CounterWithRef from '@/components/CounterWithRef.tsx';
 // import StopWatch from '@/components/StopWatch.tsx';
 import ChatBot from '@/components/ChatBot.tsx';
+import LoginForm from '@/components/LoginForm.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -52,7 +53,8 @@ function App() {
         {/*<CounterWithRef />*/}
         {/*<StopWatch />*/}
         {/*</Card>*/}
-        <ChatBot />
+        {/*<ChatBot />*/}
+        <LoginForm />
       </LayoutWithTitle>
     </>
   );
