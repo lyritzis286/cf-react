@@ -2,16 +2,16 @@
 // import ArrowFunctionComponentWithProps from './components/ArrowFunctionComponentWithProps.tsx';
 // import ArrowFunctionalComponentWithPropsType from './components/ArrowFunctionalComponentWithPropsType.tsx';
 // import Card from './components/Card.tsx';
-import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
+// import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import OnlineStatus from '@/components/OnlineStatus.tsx';
 // import AutoRedirect from '@/components/AutoRedirect.tsx';
 // import WindowSize from '@/components/WindowSize.tsx';
 // import FocusInput from '@/components/FocusInput.tsx';
 // import CounterWithRef from '@/components/CounterWithRef.tsx';
 // import StopWatch from '@/components/StopWatch.tsx';
-import ChatBot from '@/components/ChatBot.tsx';
-import LoginForm from '@/components/LoginForm.tsx';
-import PreviousValue from '@/components/PreviousValue.tsx';
+// import ChatBot from '@/components/ChatBot.tsx';
+// import LoginForm from '@/components/LoginForm.tsx';
+// import PreviousValue from '@/components/PreviousValue.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -24,40 +24,49 @@ import PreviousValue from '@/components/PreviousValue.tsx';
 // import NameChangerWithEffect from '@/components/NameChangerWithEffect.tsx';
 // import Timer from '@/components/Timer.tsx';
 
+import { Route, Routes } from 'react-router';
+import Card from '@/components/Card.tsx';
+import Timer from '@/components/Timer.tsx';
+import HomePage from '@/pages/HomePage.tsx';
+
 function App() {
   return (
     <>
-      <LayoutWithTitle pageTitle="Home Page">
-        {/*  <ArrowFunctionComponentWithProps title="I am an Arrow functional component with Props" />*/}
+      {/*<LayoutWithTitle pageTitle="Home Page">*/}
+      {/*  <ArrowFunctionComponentWithProps title="I am an Arrow functional component with Props" />*/}
 
-        {/*  <ArrowFunctionalComponentWithPropsType*/}
-        {/*    title="I am an Arrow functional component with Props"*/}
-        {/*    description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum cumque deserunt inventore minus quaerat sit. A ab accusantium excepturi facere itaque nam neque nesciunt provident repellendus sit totam, veritatis vero.*/}
+      {/*  <ArrowFunctionalComponentWithPropsType*/}
+      {/*    title="I am an Arrow functional component with Props"*/}
+      {/*    description="Lorem ipsum dolor sit amet, consectetur adipisicing elit. Cum cumque deserunt inventore minus quaerat sit. A ab accusantium excepturi facere itaque nam neque nesciunt provident repellendus sit totam, veritatis vero.*/}
 
-        {/*/>*/}
-        {/*<Card title="">*/}
-        {/*<CounterWithMoreStates />*/}
-        {/*<NameChanger />*/}
-        {/*<StateWithArray />*/}
-        {/*<p>This is a Component compositions</p>*/}
-        {/*<ClassComponent />*/}
-        {/*<UserList />*/}
-        {/*<Counter />*/}
-        {/*<CounterAdvancedWithCustomHook />*/}
-        {/*<NameChangerWithEffect />*/}
-        {/*<Timer />*/}
-        {/*<CountDown />*/}
-        {/*<OnlineStatus />*/}
-        {/*<AutoRedirect />*/}
-        {/*<WindowSize />*/}
-        {/*<FocusInput />*/}
-        {/*<CounterWithRef />*/}
-        {/*<StopWatch />*/}
-        {/*</Card>*/}
-        {/*<ChatBot />*/}
-        {/*<LoginForm />*/}
-        <PreviousValue />
-      </LayoutWithTitle>
+      {/*/>*/}
+      {/*<Card title="">*/}
+      {/*<CounterWithMoreStates />*/}
+      {/*<NameChanger />*/}
+      {/*<StateWithArray />*/}
+      {/*<p>This is a Component compositions</p>*/}
+      {/*<ClassComponent />*/}
+      {/*<UserList />*/}
+      {/*<Counter />*/}
+      {/*<CounterAdvancedWithCustomHook />*/}
+      {/*<NameChangerWithEffect />*/}
+      {/*<Timer />*/}
+      {/*<CountDown />*/}
+      {/*<OnlineStatus />*/}
+      {/*<AutoRedirect />*/}
+      {/*<WindowSize />*/}
+      {/*<FocusInput />*/}
+      {/*<CounterWithRef />*/}
+      {/*<StopWatch />*/}
+      {/*</Card>*/}
+      {/*<ChatBot />*/}
+      {/*<LoginForm />*/}
+      {/*  <PreviousValue />*/}
+      {/*</LayoutWithTitle>*/}
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/timer" element={<Timer />} />
+      </Routes>
     </>
   );
 }
