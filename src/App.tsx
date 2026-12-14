@@ -6,6 +6,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import OnlineStatus from '@/components/OnlineStatus.tsx';
 // import AutoRedirect from '@/components/AutoRedirect.tsx';
 import WindowSize from '@/components/WindowSize.tsx';
+import FocusInput from '@/components/FocusInput.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -43,7 +44,8 @@ function App() {
         {/*<CountDown />*/}
         {/*<OnlineStatus />*/}
         {/*<AutoRedirect />*/}
-        <WindowSize />
+        {/*<WindowSize />*/}
+        <FocusInput />
         {/*</Card>*/}
       </LayoutWithTitle>
     </>
