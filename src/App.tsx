@@ -11,6 +11,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import StopWatch from '@/components/StopWatch.tsx';
 import ChatBot from '@/components/ChatBot.tsx';
 import LoginForm from '@/components/LoginForm.tsx';
+import PreviousValue from '@/components/PreviousValue.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -54,7 +55,8 @@ function App() {
         {/*<StopWatch />*/}
         {/*</Card>*/}
         {/*<ChatBot />*/}
-        <LoginForm />
+        {/*<LoginForm />*/}
+        <PreviousValue />
       </LayoutWithTitle>
     </>
   );
