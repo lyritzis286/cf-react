@@ -5,10 +5,11 @@
 import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 // import OnlineStatus from '@/components/OnlineStatus.tsx';
 // import AutoRedirect from '@/components/AutoRedirect.tsx';
-import WindowSize from '@/components/WindowSize.tsx';
-import FocusInput from '@/components/FocusInput.tsx';
-import CounterWithRef from '@/components/CounterWithRef.tsx';
-import StopWatch from '@/components/StopWatch.tsx';
+// import WindowSize from '@/components/WindowSize.tsx';
+// import FocusInput from '@/components/FocusInput.tsx';
+// import CounterWithRef from '@/components/CounterWithRef.tsx';
+// import StopWatch from '@/components/StopWatch.tsx';
+import ChatBot from '@/components/ChatBot.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -49,8 +50,9 @@ function App() {
         {/*<WindowSize />*/}
         {/*<FocusInput />*/}
         {/*<CounterWithRef />*/}
-        <StopWatch />
+        {/*<StopWatch />*/}
         {/*</Card>*/}
+        <ChatBot />
       </LayoutWithTitle>
     </>
   );
