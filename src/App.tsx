@@ -8,6 +8,7 @@ import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
 import WindowSize from '@/components/WindowSize.tsx';
 import FocusInput from '@/components/FocusInput.tsx';
 import CounterWithRef from '@/components/CounterWithRef.tsx';
+import StopWatch from '@/components/StopWatch.tsx';
 // import Counter from '@/components/Counter.tsx';
 // import CountDown from '@/components/CountDown.tsx';
 // import UserList from '@/components/UserList.tsx';
@@ -47,7 +48,8 @@ function App() {
         {/*<AutoRedirect />*/}
         {/*<WindowSize />*/}
         {/*<FocusInput />*/}
-        <CounterWithRef />
+        {/*<CounterWithRef />*/}
+        <StopWatch />
         {/*</Card>*/}
       </LayoutWithTitle>
     </>
