@@ -28,6 +28,11 @@ import { Route, Routes } from 'react-router';
 import Card from '@/components/Card.tsx';
 import Timer from '@/components/Timer.tsx';
 import HomePage from '@/pages/HomePage.tsx';
+import NameChanger from '@/components/NameChanger.tsx';
+import WindowSize from '@/components/WindowSize.tsx';
+import Layout from '@/components/Layout.tsx';
+import LayoutWithTitle from '@/components/LayoutWithTitle.tsx';
+import UserPage from '@/pages/UserPage.tsx';
 
 function App() {
   return (
@@ -63,10 +68,25 @@ function App() {
       {/*<LoginForm />*/}
       {/*  <PreviousValue />*/}
       {/*</LayoutWithTitle>*/}
-      <Routes>
-        <Route path="/" element={<HomePage />} />
-        <Route path="/timer" element={<Timer />} />
-      </Routes>
+
+      <LayoutWithTitle pageTitle={'home'}>
+        <Routes>
+          <Route path="/" element={<HomePage />} />
+          <Route path="examples">
+            {/*http://localhost:5173/examples*/}
+            <Route index element={<WindowSize />} />
+            {/*http://localhost:5173/examples/timer*/}
+            <Route path="timer" element={<Timer />} />
+            {/*http://localhost:5173/examples/name-changer*/}
+            <Route path="name-changer" element={<NameChanger />} />
+          </Route>
+
+          {/*http://localhost:5173/users/15*/}
+          <Route path="users">
+            <Route path=":userId" element={<UserPage />} />
+          </Route>
+        </Routes>
+      </LayoutWithTitle>
     </>
   );
 }
