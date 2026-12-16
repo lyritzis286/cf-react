@@ -1,4 +1,4 @@
-import { matchPath, Route, Routes, useLocation } from 'react-router';
+import { Route, Routes } from 'react-router';
 import Timer from '@/components/Timer.tsx';
 import HomePage from '@/pages/HomePage.tsx';
 import NameChanger from '@/components/NameChanger.tsx';
@@ -7,6 +7,8 @@ import UserPage from '@/pages/UserPage.tsx';
 import NotFoundPage from '@/pages/NotFoundPage.tsx';
 import RouterLayout from '@/components/RouterLayout.tsx';
 import SearchPage from '@/pages/SearchPage.tsx';
+import ControlledInput from '../ControlledInput.tsx';
+import UncontrolledInput from '@/components/UncontrolledInput.tsx';
 
 function App() {
   return (
@@ -21,6 +23,11 @@ function App() {
             <Route path="timer" element={<Timer />} />
             {/*http://localhost:5173/examples/name-changer*/}
             <Route path="name-changer" element={<NameChanger />} />
+            <Route path="controlled-input" element={<ControlledInput />} />
+            <Route
+              path={'uncontrolled-input'}
+              element={<UncontrolledInput />}
+            />
           </Route>
 
           {/*http://localhost:5173/users/15*/}
@@ -28,6 +35,7 @@ function App() {
             <Route path=":userId" element={<UserPage />} />
           </Route>
           <Route path="search" element={<SearchPage />} />
+
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
