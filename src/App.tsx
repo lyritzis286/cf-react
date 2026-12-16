@@ -6,6 +6,7 @@ import WindowSize from '@/components/WindowSize.tsx';
 import UserPage from '@/pages/UserPage.tsx';
 import NotFoundPage from '@/pages/NotFoundPage.tsx';
 import RouterLayout from '@/components/RouterLayout.tsx';
+import SearchPage from '@/pages/SearchPage.tsx';
 
 function App() {
   return (
@@ -26,6 +27,7 @@ function App() {
           <Route path="users">
             <Route path=":userId" element={<UserPage />} />
           </Route>
+          <Route path="search" element={<SearchPage />} />
           <Route path="*" element={<NotFoundPage />} />
         </Route>
       </Routes>
