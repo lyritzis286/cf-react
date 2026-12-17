@@ -11,6 +11,7 @@ import ControlledInput from '../ControlledInput.tsx';
 import UncontrolledInput from '@/components/UncontrolledInput.tsx';
 import MultifieldForm from '@/components/MultifieldForm.tsx';
 import MultifieldFormWithValidation from '@/components/MultifieldFormWithValidation.tsx';
+import MultifieldFormWithZod from '@/components/MultifieldFormWithZod.tsx';
 
 function App() {
   return (
@@ -34,6 +35,10 @@ function App() {
             <Route
               path="multifield-form-validation"
               element={<MultifieldFormWithValidation />}
+            />
+            <Route
+              path="multifield-form-zod"
+              element={<MultifieldFormWithZod />}
             />
           </Route>
 
