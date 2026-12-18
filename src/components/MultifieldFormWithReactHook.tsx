@@ -6,14 +6,16 @@ import { useState } from 'react';
 const formSchema = z.object({
   name: z.string().trim().min(1, { error: 'Name is required' }),
   email: z
-    .email({ error: 'Invalid email address' })
-    .min(1, { error: 'Email is required' }),
+    .string()
+    .trim()
+    .min(1, { error: 'Email is required' })
+    .pipe(z.email({ error: 'Invalid email address' })),
   message: z
     .string()
     .trim()
-    .min(5, { error: 'Message must be greater than 5 characters' })
     .min(1, { error: 'Message is required' })
-    .max(8, { error: 'Message must be less than 8 characters' }),
+    .min(5, { error: 'Message must be greater than 5 characters' })
+    .max(16, { error: 'Message must be less than 16 characters' }),
 });
 
 type FormValues = z.infer<typeof formSchema>;
@@ -72,7 +74,6 @@ const MultifieldFormWithReactHook = () => {
           <div>
             <input
               {...register('email')}
-              type="email"
               className="w-full rounded px-4 py-2 border"
               placeholder="Email"
             />
@@ -126,18 +127,18 @@ const MultifieldFormWithReactHook = () => {
           </p>
         </div>
         {submittedData && (
-          <div className="flex gap-4 mt-6 max-w-md mx-auto border-t pt-4 space-y-2">
+          <div className="flex flex-col gap-4 mt-6 max-w-md mx-auto border-t pt-4 space-y-2">
             <h3 className="font-semibold mb-2">Submitted Data</h3>
             <p>
-              <strong>Name:</strong>
+              <strong>Name: </strong>
               {submittedData.name}
             </p>
             <p>
-              <strong>Email:</strong>
+              <strong>Email: </strong>
               {submittedData.email}
             </p>
             <p>
-              <strong>Message:</strong>
+              <strong>Message: </strong>
               {submittedData.message}
             </p>
           </div>
